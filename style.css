@@ -1,0 +1,66 @@
+/* Play Media perioderapport, maten in pt. Sjabloon v0.6, 02/12/2026 */
+@page{size:595.28pt 841.89pt;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font-family:'DejaVu Sans';color:#19394d}
+.page{position:relative;width:595.28pt;height:841.89pt;page-break-after:always;overflow:hidden}
+.page:last-child{page-break-after:auto}
+.topbar{position:absolute;left:0;top:0;width:595.28pt;height:7pt;background:#ff0033}
+.logo-top{position:absolute;left:516.5pt;top:17pt;width:44pt}
+.logo-bot{position:absolute;left:520pt;top:790pt;width:35pt}
+.kicker{position:absolute;left:31pt;top:31.4pt;font-size:7.2pt;font-weight:bold;color:#ff0033;text-transform:uppercase}
+.title{position:absolute;left:31pt;top:52.6pt;font-size:17.8pt;font-weight:bold;width:474pt;white-space:nowrap}
+.sub{position:absolute;left:31pt;top:78.4pt;font-size:6.2pt;color:#7d8fa9}
+.src{position:absolute;left:31pt;top:815.8pt;font-size:5.5pt;color:#7d8fa9}
+.pno{position:absolute;left:555pt;top:820.3pt;width:9pt;text-align:right;font-size:5.5pt}
+.body{position:absolute;left:31pt;width:533.3pt}
+.ctx{background:#f4f6f9;border:0.5pt solid #ccd6e3;border-left:2.4pt solid #ff0033;padding:8pt 11pt 8pt 8.6pt}
+.ctx h4{margin:0 0 6pt;font-size:7.1pt;color:#ff0033}
+.ctx p{margin:0;font-size:8.2pt;line-height:10.4pt}
+.lead p{margin:0 0 4pt;font-size:8.1pt;line-height:10.2pt;word-spacing:-0.15pt}
+.lead p.warn{color:#ff0033}
+.kpis{display:flex;gap:5pt}
+.kpi{width:84.7pt;height:62pt;border:0.5pt solid #ccd6e3;padding:5pt 4pt}
+.kpi b{display:block;font-size:5.5pt;color:#7d8fa9;height:11pt;line-height:6pt}
+.kpi .v{display:block;font-size:16.3pt;font-weight:bold;color:#ff0033;height:20pt;line-height:20pt;white-space:nowrap}
+.kpi .v.open{color:#7d8fa9}
+.kpi i{display:block;font-style:normal;font-size:5.5pt;line-height:6.3pt;color:#7d8fa9}
+.h-sec{font-size:6.7pt;font-weight:bold;color:#ff0033;margin:0 0 4pt}
+.note{font-size:5.5pt;line-height:6.8pt;color:#7d8fa9;max-width:525pt}
+.note.warn{color:#ff0033}
+table{border-collapse:collapse;width:100%;table-layout:fixed}
+th{background:#17314f;color:#fff;font-weight:bold;text-align:left;padding:0 3pt;vertical-align:middle}
+td{padding:0 3pt;vertical-align:middle;white-space:nowrap;overflow:hidden}
+tbody tr:nth-child(odd) td{background:#ecf1f6}
+tr.avg td{background:#fdf0f2!important;font-weight:bold}
+tr.grp td{font-weight:bold}
+.r{text-align:right}.c{text-align:center}
+.pl{color:#ff0033}.b{font-weight:bold}
+td.lg{padding:0 1pt}td.lg img{display:block}
+.up{color:#168458}.dn{color:#ff0033}.eq{color:#7d8fa9}
+td.open{color:#7d8fa9;font-weight:bold;background:#f4f6f9!important}
+.t-mini th{font-size:5.6pt;height:23pt;line-height:6.3pt}.t-mini td{font-size:5.8pt;height:14.2pt}
+.t-dbl th{font-size:5.6pt;height:23pt;line-height:6.3pt}.t-dbl td{font-size:5.9pt;height:15.2pt}
+.t-app th{font-size:6pt;height:23pt}.t-app td{font-size:6.1pt;height:14.2pt;color:#18364c}
+.t-30 th{font-size:7.2pt;height:25pt;line-height:8pt}.t-30 td{font-size:7.8pt;height:18.5pt}
+.t-15 th{font-size:7.2pt;height:25pt;line-height:8pt}.t-15 td{font-size:7.8pt;height:18.5pt}
+.t-seiz th{font-size:6.6pt;height:22pt;line-height:7pt}.t-seiz td{font-size:6.6pt;height:13pt}
+.t-seiz.long td{height:14pt}
+.t-mad th{font-size:7.4pt;height:20pt}.t-mad td{font-size:7.4pt;height:15.5pt}
+.t-kt th{font-size:7.4pt;height:20pt}.t-kt td{font-size:7.4pt;height:16pt}
+.t-cmp th{font-size:6pt;height:22pt}.t-cmp td{font-size:6.1pt;height:14pt}
+.t-op th{font-size:6pt;height:22pt}.t-op td{font-size:6.1pt;height:15pt}
+.t-det th{font-size:5.8pt;height:26pt;line-height:6.5pt;padding:0 1.5pt}
+.t-det td{font-size:5.9pt;padding:0 1.5pt}
+.t-det td.tt{white-space:normal;line-height:6.3pt}
+.t-det.r20 td{height:13pt}.t-det.r10 td{height:15.7pt;font-size:6.2pt}
+.chbox{position:absolute;left:31pt;width:54pt;height:25pt;display:flex;align-items:center;justify-content:center}
+.chbox img{max-width:54pt;max-height:25pt;width:auto;height:auto}
+.sec-lbl{position:absolute;font-size:6.7pt;font-weight:bold;color:#ff0033}
+.open-box{border:0.75pt dashed #7d8fa9;background:#f4f6f9;padding:10pt 12pt;color:#19394d}
+.open-box h5{margin:0 0 4pt;font-size:8pt;color:#7d8fa9}
+.open-box p{margin:0;font-size:7pt;line-height:9pt}
+.hbar{display:flex;align-items:center;height:15.5pt;font-size:7pt}
+.hbar:nth-child(odd){background:#ecf1f6}
+.hbar .lbl{width:160pt;padding-left:3pt}.hbar .bar{flex:1;height:8pt}
+.hbar .bar span{display:block;height:8pt;background:#ff0033}.hbar .val{width:70pt;text-align:right;font-weight:bold;padding-right:3pt}
+.meet{border:0.5pt solid #ccd6e3;padding:6pt;font-size:6pt;line-height:7.5pt;color:#7d8fa9}
